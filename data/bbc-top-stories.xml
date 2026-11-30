@@ -9,11 +9,19 @@
             <link>https://www.bbc.co.uk/news</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Mon, 30 Nov 2026 14:14:47 GMT</lastBuildDate>
+        <lastBuildDate>Mon, 30 Nov 2026 15:12:11 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
         <ttl>15</ttl>
+        <item>
+            <title><![CDATA[Spain's right wing heads for power as Sánchez resigns as Socialist Party leader]]></title>
+            <description><![CDATA[Alberto Núñez Feijóo's People's Party can command a majority in Spain if it works with the anti-immigration Vox.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmly52nyq0ldo#1</guid>
+            <pubDate>Mon, 30 Nov 2026 14:00:16 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ba17/live/1999d790-ecbe-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
         <item>
             <title><![CDATA[Watch: Spain's far right eyeing role in power for first time in 51 years]]></title>
             <description><![CDATA[Spain's People's Party and the far-right Vox party are on track to hold a majority of seats if they agree to a coalition.]]></description>
@@ -23,11 +31,19 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9d9/live/eca799e0-eca2-11f1-99b6-a35a62fa4264.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Two men plead guilty to burglary at Prince and Princess of Wales's country home]]></title>
+            <description><![CDATA[They admit taking cufflinks and a clock from Anmer Hall on the Sandringham Estate. ]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqm25l1m7rl5o#1</guid>
+            <pubDate>Mon, 30 Nov 2026 15:05:07 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d37/live/36c0f650-e8e0-11f1-a3b9-79c60ec9ab33.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[PM says Channel 4 must 'listen carefully' to abuse victims over Huw Edwards film]]></title>
             <description><![CDATA[Andy Burnham says hearing from perpetrators risks "drowning out the voices of victims".]]></description>
             <link>https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c9ly4zz6vr22o#1</guid>
-            <pubDate>Mon, 30 Nov 2026 13:59:47 GMT</pubDate>
+            <pubDate>Mon, 30 Nov 2026 14:36:25 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b4be/live/c34888b0-ecc1-11f1-b324-798a232d0975.jpg"/>
         </item>
         <item>
@@ -39,28 +55,20 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08ad/live/d718f040-eca9-11f1-b49d-d3d9eece4b14.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Chancellor to advise households to consider fixing energy prices ahead of January increase]]></title>
-            <description><![CDATA[John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm4gnp924ed8o#1</guid>
-            <pubDate>Mon, 30 Nov 2026 12:22:00 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Army's Ajax armoured vehicle programme costs to rise to more than £8bn]]></title>
-            <description><![CDATA[The latest review of the Army's Ajax armoured vehicle programme found serious failures in quality and safety.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cmvg2wrjxd1qo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmvg2wrjxd1qo#1</guid>
-            <pubDate>Mon, 30 Nov 2026 13:54:05 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700b/live/e9f8e4e0-ecb3-11f1-8c26-c73f200610dd.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[BBC Sound of 2027: Meet your new favourite artists]]></title>
             <description><![CDATA[The annual list tips the musicians who could become household names in the next 12 months.]]></description>
             <link>https://www.bbc.co.uk/news/articles/ck1wr39prelgo?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ck1wr39prelgo#1</guid>
             <pubDate>Mon, 30 Nov 2026 09:29:47 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e50c/live/5c81e220-ea82-11f1-a094-5fdc692f3e33.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Army's Ajax armoured vehicle programme costs to rise to more than £8bn]]></title>
+            <description><![CDATA[The latest review of the Army's Ajax armoured vehicle programme found serious failures in quality and safety.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmvg2wrjxd1qo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmvg2wrjxd1qo#1</guid>
+            <pubDate>Mon, 30 Nov 2026 14:45:56 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700b/live/e9f8e4e0-ecb3-11f1-8c26-c73f200610dd.jpg"/>
         </item>
         <item>
             <title><![CDATA[Cold, snow and ice more likely according to Met Office winter forecast ]]></title>
@@ -71,20 +79,20 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b795/live/a8e0f730-eb51-11f1-9cf7-135cfa88f02c.jpg"/>
         </item>
         <item>
-            <title><![CDATA['Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject]]></title>
-            <description><![CDATA[Prime Minister Andy Burnham says the current education system in England is "built for some but not all".]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqn8340xvvxlo#1</guid>
-            <pubDate>Mon, 30 Nov 2026 14:05:52 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b4e/live/76ec7f10-ec2d-11f1-a116-1d5ead48141a.jpg"/>
+            <title><![CDATA[Flights grounded at Edinburgh Airport after EasyJet plane incident]]></title>
+            <description><![CDATA[Staff at the airport were made aware of a malfunction with the plane from Belfast and an emergency response was launched.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmy0ey401g65o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmy0ey401g65o#1</guid>
+            <pubDate>Mon, 30 Nov 2026 13:27:48 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d27/live/1a354480-eccf-11f1-99a1-253766e7ad8b.jpg"/>
         </item>
         <item>
-            <title><![CDATA[NHS blood test could help solve thousands of mystery cancer cases]]></title>
-            <description><![CDATA[The ctDNA blood test looks for tell-tale genetic material that can suggest where the cancer began. ]]></description>
-            <link>https://www.bbc.co.uk/news/articles/ck62pw71237wo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ck62pw71237wo#1</guid>
-            <pubDate>Mon, 30 Nov 2026 00:10:40 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/01f4/live/5770a220-ea3d-11f1-9fc4-ef897a334b75.jpg"/>
+            <title><![CDATA[Chancellor to advise households to consider fixing energy prices ahead of January increase]]></title>
+            <description><![CDATA[John Healey's rare intervention comes ahead of a substantial increase in the price cap in January.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm4gnp924ed8o#1</guid>
+            <pubDate>Mon, 30 Nov 2026 12:22:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c9e/live/cd15f170-ec67-11f1-a094-5fdc692f3e33.jpg"/>
         </item>
         <item>
             <title><![CDATA[Huw Edwards documentary does him few favours - and leaves questions for Channel 4]]></title>
@@ -143,12 +151,20 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c0e8/live/1e985050-ecaa-11f1-99b6-a35a62fa4264.jpg"/>
         </item>
         <item>
-            <title><![CDATA[DWP deploys 600 extra staff with services still offline after cyber attack]]></title>
-            <description><![CDATA[Claimants should call the government helpline if their payments are late or they are concerned about the attack.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cxvg275y9de8o#4</guid>
-            <pubDate>Mon, 30 Nov 2026 09:30:36 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ef/live/2c353ff0-ea95-11f1-a094-5fdc692f3e33.jpg"/>
+            <title><![CDATA[Ukraine curbing news reports on Russian strikes criticised by press freedom group]]></title>
+            <description><![CDATA[Banning reports about the impact of attacks on critical infrastructure was unlikely to be effective, critics say.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmdx1rn4yypro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmdx1rn4yypro#4</guid>
+            <pubDate>Mon, 30 Nov 2026 14:28:39 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e4e/live/42f9ab40-eccf-11f1-99b6-a35a62fa4264.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['Once-in-a-generation' curriculum overhaul to offer AI as GCSE subject]]></title>
+            <description><![CDATA[Prime Minister Andy Burnham says the current education system in England is "built for some but not all".]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqn8340xvvxlo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqn8340xvvxlo#4</guid>
+            <pubDate>Mon, 30 Nov 2026 14:05:52 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5b4e/live/76ec7f10-ec2d-11f1-a116-1d5ead48141a.jpg"/>
         </item>
         <item>
             <title><![CDATA[What you need to know about Rodrigo Duterte’s historic ICC trial]]></title>
@@ -181,14 +197,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6wy9prq22jgo#4</guid>
             <pubDate>Mon, 30 Nov 2026 12:15:33 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2a82/live/12edd180-ecb4-11f1-a094-5fdc692f3e33.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Convicted killer Stephen McCullagh pleads guilty to voyeurism charges]]></title>
-            <description><![CDATA[Natalie McNally's murderer secretly recorded his 11 victims between 2007 to 2023 without their consent.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c5x2wpjxn4k4o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c5x2wpjxn4k4o#4</guid>
-            <pubDate>Mon, 30 Nov 2026 12:00:39 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0b10/live/16498a30-ecb5-11f1-8c26-c73f200610dd.jpg"/>
         </item>
         <item>
             <title><![CDATA[More than 100 aftershocks so far recorded after Los Angeles earthquake]]></title>
@@ -245,14 +253,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/rugby-union/articles/c81dv0xnpl7wo#8</guid>
             <pubDate>Mon, 30 Nov 2026 11:03:16 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a31d/live/f0ad5490-ecab-11f1-aefe-a973a49fb758.png"/>
-        </item>
-        <item>
-            <title><![CDATA[Seattle crossed line with wife insults - Juszczyk]]></title>
-            <description><![CDATA[San Francisco 49ers full-back Kyle Juszczyk says some Seattle Seahawks players "crossed the line" with derogatory comments about his wife.]]></description>
-            <link>https://www.bbc.co.uk/sport/american-football/articles/cqx2el3ez0rdo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/american-football/articles/cqx2el3ez0rdo#8</guid>
-            <pubDate>Mon, 30 Nov 2026 11:47:02 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/995e/live/9feb0e90-ecaf-11f1-8c26-c73f200610dd.jpg"/>
         </item>
     </channel>
 </rss>
