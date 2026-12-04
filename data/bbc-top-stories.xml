@@ -9,27 +9,11 @@
             <link>https://www.bbc.co.uk/news</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 04 Dec 2026 04:42:37 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 04 Dec 2026 05:06:47 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
         <ttl>15</ttl>
-        <item>
-            <title><![CDATA[Jensen Huang says AI chips were smuggled into China in bruising Senate hearing]]></title>
-            <description><![CDATA[The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo#1</guid>
-            <pubDate>Thu, 03 Dec 2026 23:02:31 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[What we learned from Jensen Huang's tense Senate hearing]]></title>
-            <description><![CDATA[During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.]]></description>
-            <link>https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o#1</guid>
-            <pubDate>Thu, 03 Dec 2026 22:57:43 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88b4/live/7d6232d0-ef6c-11f1-99a1-253766e7ad8b.jpg"/>
-        </item>
         <item>
             <title><![CDATA[Russell Brand lodges appeal after rape and sexual assault convictions]]></title>
             <description><![CDATA[The disgraced comedian was convicted in November and is currently serving his sentence at HMP Littlehey.]]></description>
@@ -39,12 +23,28 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4aa4/live/c3507390-ef14-11f1-ac3d-8f9cc99cd63e.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Why are tech firms worried about our online security?]]></title>
-            <description><![CDATA[OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards.]]></description>
-            <link>https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c9rkgrxn0623o#1</guid>
-            <pubDate>Thu, 03 Dec 2026 15:30:34 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/128b/live/6f247f40-ef24-11f1-99a1-253766e7ad8b.jpg"/>
+            <title><![CDATA[US 'concerned' by reported plans to fund BBC with streaming service fee]]></title>
+            <description><![CDATA[The UK government has not confirmed recent speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm5y1526nr29o#1</guid>
+            <pubDate>Fri, 04 Dec 2026 03:39:36 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/787e/live/3c1b9d70-ef9e-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Bitcoin hits two-year low over AI encryption fears]]></title>
+            <description><![CDATA[Some of the world's biggest tech firms have urged organisations to update their encryption systems.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw5y12262y5no#1</guid>
+            <pubDate>Fri, 04 Dec 2026 04:33:50 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bdc/live/41140540-ef96-11f1-81a6-2daf15df7efa.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[What we learned from Jensen Huang's tense Senate hearing]]></title>
+            <description><![CDATA[During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o#1</guid>
+            <pubDate>Thu, 03 Dec 2026 22:57:43 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88b4/live/7d6232d0-ef6c-11f1-99a1-253766e7ad8b.jpg"/>
         </item>
         <item>
             <title><![CDATA[David Jason says online allegations of being sexual predator are 'nasty and false']]></title>
@@ -71,12 +71,20 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a55/live/d8b92b60-ef1d-11f1-99a1-253766e7ad8b.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Weather presenter Tomasz Schafernaker to leave BBC after 25 years]]></title>
-            <description><![CDATA["My chapter at BBC Weather will soon draw to a close," the long-serving presenter posted on Instagram.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cj752xd45702o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cj752xd45702o#1</guid>
-            <pubDate>Thu, 03 Dec 2026 16:14:27 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2607/live/6d57dbf0-ef2c-11f1-9997-39ed46de714d.jpg"/>
+            <title><![CDATA[Why are tech firms worried about our online security?]]></title>
+            <description><![CDATA[OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/c9rkgrxn0623o#1</guid>
+            <pubDate>Thu, 03 Dec 2026 15:30:34 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/128b/live/6f247f40-ef24-11f1-99a1-253766e7ad8b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder]]></title>
+            <description><![CDATA[The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckm2my74gn6ro#1</guid>
+            <pubDate>Fri, 04 Dec 2026 04:38:48 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg"/>
         </item>
         <item>
             <title><![CDATA[Taylor Swift addresses why she has not released photos of her wedding dress ]]></title>
@@ -95,20 +103,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7607/live/e0935360-ef36-11f1-99b6-a35a62fa4264.jpg"/>
         </item>
         <item>
-            <title><![CDATA[US 'concerned' by reported plans to fund BBC with streaming service fee]]></title>
-            <description><![CDATA[The UK government has not confirmed recent speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm5y1526nr29o#1</guid>
-            <pubDate>Fri, 04 Dec 2026 03:39:36 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bb5/live/da669c90-ef86-11f1-a85c-95a64e111c76.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Exiled opposition leader Edmundo González returns to Venezuela]]></title>
             <description><![CDATA[He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.]]></description>
             <link>https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c3702117kdj5o#1</guid>
             <pubDate>Fri, 04 Dec 2026 04:22:31 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8ec/live/e77bad40-ef8f-11f1-8a42-af75a4c04751.jpg"/>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg"/>
         </item>
         <item>
             <title><![CDATA[Pride and Prejudice director says new series is a 'huge responsibility']]></title>
@@ -175,6 +175,14 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bac/live/5fea3750-8cf4-11f1-a7ab-8b30adf0800a.png"/>
         </item>
         <item>
+            <title><![CDATA[Weather presenter Tomasz Schafernaker to leave BBC after 25 years]]></title>
+            <description><![CDATA["My chapter at BBC Weather will soon draw to a close," the long-serving presenter posted on Instagram.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cj752xd45702o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cj752xd45702o#4</guid>
+            <pubDate>Thu, 03 Dec 2026 16:14:27 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2607/live/6d57dbf0-ef2c-11f1-9997-39ed46de714d.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[China proposes new rules to stop people falling in love with robots]]></title>
             <description><![CDATA[The proposed rules aim to stop people falling in love with robots and curb "excessive emotional companionship".]]></description>
             <link>https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -199,12 +207,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7d1d/live/2fc49820-ef3e-11f1-8877-c55f6d31b950.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv]]></title>
-            <description><![CDATA[The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ck879rx3ywxxo#4</guid>
-            <pubDate>Thu, 03 Dec 2026 22:21:29 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg"/>
+            <title><![CDATA[Jensen Huang says AI chips were smuggled into China in bruising Senate hearing]]></title>
+            <description><![CDATA[The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling,  his affair with an alleged Chinese spy and national security concerns.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo#4</guid>
+            <pubDate>Thu, 03 Dec 2026 23:02:31 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg"/>
         </item>
         <item>
             <title><![CDATA[Boy drowns and thousands displaced in Gaza as heavy rain causes more flooding]]></title>
@@ -213,14 +221,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckx28y0zd5ero#4</guid>
             <pubDate>Thu, 03 Dec 2026 14:52:17 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/924d/live/b2527c00-ef23-11f1-99a1-253766e7ad8b.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Women's World Cup praised for not pricing out fans]]></title>
-            <description><![CDATA[With tickets working out at under £10 per game, Fifa's ticket pricing for next year's Women's World Cup in Brazil is receiving plaudits.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cmx29pk5nplvo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmx29pk5nplvo#4</guid>
-            <pubDate>Thu, 03 Dec 2026 14:24:16 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6fd9/live/b650bea0-ef16-11f1-ac3d-8f9cc99cd63e.jpg"/>
         </item>
         <item>
             <title><![CDATA[Download now]]></title>
