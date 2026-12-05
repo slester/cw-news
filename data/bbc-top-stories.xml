@@ -9,11 +9,19 @@
             <link>https://www.bbc.co.uk/news</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 12:28:26 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 13:11:38 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
         <ttl>15</ttl>
+        <item>
+            <title><![CDATA[MI6 chief accuses Russia of sabotage, assassinations and cyber attacks]]></title>
+            <description><![CDATA[In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a "world of unpeace" that is "complex, contested" and "on an escalatory path".]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c63rgz4d957qo#1</guid>
+            <pubDate>Sat, 05 Dec 2026 12:57:42 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/52eb/live/e6c46db0-f0ac-11f1-99b6-a35a62fa4264.jpg"/>
+        </item>
         <item>
             <title><![CDATA[Keep AI under human control or risk extinction, Anthropic investor warns]]></title>
             <description><![CDATA[Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects "human extinction in the next few years".]]></description>
@@ -43,16 +51,8 @@
             <description><![CDATA[Donald Trump says the pilot "is in great shape" and "nobody knows exactly what happened to the plane".]]></description>
             <link>https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ck868y92xjy6o#1</guid>
-            <pubDate>Sat, 05 Dec 2026 11:20:56 GMT</pubDate>
+            <pubDate>Sat, 05 Dec 2026 12:28:39 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?]]></title>
-            <description><![CDATA[Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwvg2vqem094o#1</guid>
-            <pubDate>Sat, 05 Dec 2026 10:04:08 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg"/>
         </item>
         <item>
             <title><![CDATA['There's no way to prepare': The Americans who have witnessed firing squad executions]]></title>
@@ -61,14 +61,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/crp3eze24w1po#1</guid>
             <pubDate>Sat, 05 Dec 2026 08:54:40 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png"/>
-        </item>
-        <item>
-            <title><![CDATA[Meet the face behind a viral AI chatbot]]></title>
-            <description><![CDATA[An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.]]></description>
-            <link>https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cxlylgyymvn1o#1</guid>
-            <pubDate>Sat, 05 Dec 2026 06:56:25 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37ae/live/9c1f5eb0-f01f-11f1-a094-5fdc692f3e33.png"/>
         </item>
         <item>
             <title><![CDATA[15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham]]></title>
@@ -95,6 +87,14 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30e5/live/091f2110-efff-11f1-99a1-253766e7ad8b.jpg"/>
         </item>
         <item>
+            <title><![CDATA[From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?]]></title>
+            <description><![CDATA[Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwvg2vqem094o#2</guid>
+            <pubDate>Sat, 05 Dec 2026 10:04:08 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Warren Buffett made billions - here's what you can learn from his approach to money]]></title>
             <description><![CDATA[Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.]]></description>
             <link>https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -106,9 +106,33 @@
             <title><![CDATA[New questions raised by BBC investigation into couple's limoncello poisoning deaths]]></title>
             <description><![CDATA[Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cx987p44lrdgo#2</guid>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cx987p44lrdgo#4</guid>
             <pubDate>Sat, 05 Dec 2026 06:02:51 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d4f/live/d70e99b0-f00f-11f1-b798-c3540079c0bd.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Man Utd fans try to stop team leaving training ground]]></title>
+            <description><![CDATA[A group of Manchester United fans are at the club's Carrington training ground and plan to block the team's departure for Saturday's Premier League match at Old Trafford.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo#4</guid>
+            <pubDate>Sat, 05 Dec 2026 12:54:09 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3da7/live/a1445ce0-f0a8-11f1-bc8d-79584d2d9d2b.png"/>
+        </item>
+        <item>
+            <title><![CDATA[Are weather forecasts predicting a cold snap next week?]]></title>
+            <description><![CDATA[Sarah Keith-Lucas looks at whether there's any cold or snowy weather predicted for the rest of December.]]></description>
+            <link>https://www.bbc.co.uk/weather/articles/cry49wkjnzzwo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/weather/articles/cry49wkjnzzwo#4</guid>
+            <pubDate>Sat, 05 Dec 2026 12:25:29 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbbd/live/ecf01370-f0a6-11f1-bc8d-79584d2d9d2b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Meet the face behind a viral AI chatbot]]></title>
+            <description><![CDATA[An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cxlylgyymvn1o#4</guid>
+            <pubDate>Sat, 05 Dec 2026 06:56:25 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37ae/live/9c1f5eb0-f01f-11f1-a094-5fdc692f3e33.png"/>
         </item>
         <item>
             <title><![CDATA[Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony]]></title>
@@ -117,38 +141,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c3zxv7r15wpno#4</guid>
             <pubDate>Sat, 05 Dec 2026 03:44:06 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04e7/live/d1446220-f047-11f1-ae32-31dc6dbf9c2e.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Hugh Jackman's Norwich City investment: how he fell for an unfashionable club]]></title>
-            <description><![CDATA[Hollwood actor Hugh Jackman is expected to take a stake in Championship club Norwich City.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c6wy48ww7g9eo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6wy48ww7g9eo#4</guid>
-            <pubDate>Sat, 05 Dec 2026 06:02:09 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9170/live/2e740e00-ef17-11f1-ac3d-8f9cc99cd63e.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Relax rules on under-16s working to boost Christmas jobs, Tories say]]></title>
-            <description><![CDATA[The party wants under-16s to be allowed to work until 21:00 and a two-hour limit on Sunday shifts to be axed.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c6j9mrgx1m72o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6j9mrgx1m72o#4</guid>
-            <pubDate>Fri, 04 Dec 2026 23:45:37 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0451/live/5f6ec370-f015-11f1-b798-c3540079c0bd.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[US Ambassador to UN Mike Waltz named as new White House press secretary]]></title>
-            <description><![CDATA[Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat. ]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6894k714nelo#4</guid>
-            <pubDate>Sat, 05 Dec 2026 05:25:10 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Mayor Luke Campbell quits Reform UK]]></title>
-            <description><![CDATA[Luke Campbell claims national politics had created obstacles to doing the job he was elected to do.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ck987q5vj585o#4</guid>
-            <pubDate>Sat, 05 Dec 2026 05:10:55 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c0b/live/99ed1470-d21a-11f1-8f84-ebd3099fed63.jpg"/>
         </item>
         <item>
             <title><![CDATA[Woman claims £12m lottery prize six months after ticket thrown in bin]]></title>
@@ -167,28 +159,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b185/live/1dfd8950-efff-11f1-99a1-253766e7ad8b.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Ebony was living her best life at an Alex Warren concert - the next minute she was gone]]></title>
-            <description><![CDATA[The teenager collapsed and died while at a concert with her mother after suffering a sudden cardiac arrest, just two days before her 18th birthday.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c51k9pn39n0mo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c51k9pn39n0mo#5</guid>
-            <pubDate>Wed, 02 Dec 2026 07:27:01 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e2f2/live/b7376b70-ee21-11f1-a094-5fdc692f3e33.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[The teenagers campaigning for a GCSE in Romanian]]></title>
-            <description><![CDATA[It is the second most spoken foreign language in England and Wales, but there is no Romanian GCSE.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cqn4ey8e0em8o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqn4ey8e0em8o#5</guid>
-            <pubDate>Tue, 01 Dec 2026 06:08:08 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b72e/live/e15e7890-e4e3-11f1-b039-c1944465024e.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Coming off the pill: Why it's no longer the automatic choice when it comes to contraception]]></title>
-            <description><![CDATA[The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm98x7ky84g7o#5</guid>
-            <pubDate>Sun, 29 Nov 2026 00:06:11 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f9c/live/e8884040-ea76-11f1-99b6-a35a62fa4264.jpg"/>
+            <title><![CDATA[Trump given ‘magnificent’ rug with his face on it]]></title>
+            <description><![CDATA[Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a "magnificent masterpiece". ]]></description>
+            <link>https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cm62pvkkrl56o#5</guid>
+            <pubDate>Tue, 01 Dec 2026 19:43:01 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5be1/live/5d9bf5e0-edbd-11f1-a094-5fdc692f3e33.jpg"/>
         </item>
         <item>
             <title><![CDATA[Postcard finally arrives 37 years after being sent]]></title>
@@ -197,6 +173,22 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6n4kz72wnz0o#5</guid>
             <pubDate>Sat, 28 Nov 2026 12:17:08 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5172/live/b1dc8a50-e4ff-11f1-a8e4-b1e12a49db15.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Sober man's mince pie bite sparks label appeal]]></title>
+            <description><![CDATA[Sam Phillips says he did not realise the festive treat from Morrisons contained alcohol.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ckn90j9j0prjo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckn90j9j0prjo#5</guid>
+            <pubDate>Sun, 29 Nov 2026 06:41:39 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45b5/live/5fdc6450-ea6d-11f1-a828-d384c0290f6b.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Squishies seized as parents warned about safety fears]]></title>
+            <description><![CDATA[The impounded toys failed to meet basic safety standards, Irish officials have said.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c9zr5432ry3lo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c9zr5432ry3lo#5</guid>
+            <pubDate>Thu, 03 Dec 2026 10:13:36 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c377/live/5f324580-f0ab-11f1-99a1-253766e7ad8b.jpg"/>
         </item>
         <item>
             <title><![CDATA[Download now]]></title>
@@ -223,20 +215,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31de/live/3e07f7f0-effd-11f1-a094-5fdc692f3e33.jpg"/>
         </item>
         <item>
-            <title><![CDATA[From Anfield to Harvard: Origi on Liverpool and life after football]]></title>
-            <description><![CDATA[Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o#9</guid>
-            <pubDate>Sat, 05 Dec 2026 06:47:58 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6482/live/a354dec0-ef26-11f1-9997-39ed46de714d.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Bancroft in Test contention despite Cummins issues]]></title>
-            <description><![CDATA[Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.]]></description>
-            <link>https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo#9</guid>
-            <pubDate>Sat, 05 Dec 2026 08:29:27 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7c1/live/26ed68a0-f07c-11f1-a31c-5500d230bb6a.jpg"/>
+            <title><![CDATA[Man Utd fans try to stop team leaving training ground]]></title>
+            <description><![CDATA[A group of Manchester United fans are at the club's Carrington training ground and plan to block the team's departure for Saturday's Premier League match at Old Trafford.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cqn0de2xn63wo#9</guid>
+            <pubDate>Sat, 05 Dec 2026 12:54:09 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3da7/live/a1445ce0-f0a8-11f1-bc8d-79584d2d9d2b.png"/>
         </item>
         <item>
             <title><![CDATA[Bare-knuckle boxer dies after collapsing during fight]]></title>
@@ -247,12 +231,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6966/live/4a489e30-f0a1-11f1-bfdd-1def33bf93bb.png"/>
         </item>
         <item>
-            <title><![CDATA[Rees-Zammit adds to Wales' Six Nations injury worry]]></title>
-            <description><![CDATA[Wales have early Six Nations injury concerns after Bristol wing Louis Rees-Zammit and Ospreys scrum-half Reuben Morgan-Williams limp off.]]></description>
-            <link>https://www.bbc.co.uk/sport/rugby-union/articles/cw053v7j072zo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/rugby-union/articles/cw053v7j072zo#9</guid>
-            <pubDate>Sat, 05 Dec 2026 10:27:55 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/96bd/live/a29c63e0-f089-11f1-8b01-6dfdb08d66dd.jpg"/>
+            <title><![CDATA[Bancroft in Test contention despite Cummins issues]]></title>
+            <description><![CDATA[Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.]]></description>
+            <link>https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo#9</guid>
+            <pubDate>Sat, 05 Dec 2026 08:29:27 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7c1/live/26ed68a0-f07c-11f1-a31c-5500d230bb6a.jpg"/>
         </item>
     </channel>
 </rss>
