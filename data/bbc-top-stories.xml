@@ -9,7 +9,7 @@
             <link>https://www.bbc.co.uk/news</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 08 Dec 2026 14:48:12 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 08 Dec 2026 15:23:41 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
@@ -24,11 +24,11 @@
         </item>
         <item>
             <title><![CDATA[Far right takes power in German state for first time since World War Two]]></title>
-            <description><![CDATA[Opponents had tried to stop the AfD from forming its first regional government in Saxony-Anhalt.]]></description>
+            <description><![CDATA[Germany's chancellor warns of a "profound turning-point" after the AfD's Ulrich Siegmund becomes leader of Saxony-Anhalt.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cj5y177legd0o#1</guid>
-            <pubDate>Tue, 08 Dec 2026 13:44:12 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a558/live/8bf7bcc0-f309-11f1-99a1-253766e7ad8b.jpg"/>
+            <pubDate>Tue, 08 Dec 2026 15:00:06 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg"/>
         </item>
         <item>
             <title><![CDATA[Mother of Nowak killer detained under immigration powers after early prison sentence release]]></title>
@@ -39,20 +39,20 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f63d/live/8fe0dc80-5aa8-11f1-b277-cd187c78657d.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Watch: What we know about UK's under-16s social media ban]]></title>
-            <description><![CDATA[The BBC's technology editor Zoe Kleinman explains how the ban will work when enforced in May 2027.]]></description>
-            <link>https://www.bbc.co.uk/news/videos/cmwy9v0927g7o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cmwy9v0927g7o#1</guid>
-            <pubDate>Mon, 07 Dec 2026 22:27:46 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d830/live/581dbb10-f28d-11f1-99a1-253766e7ad8b.jpg"/>
+            <title><![CDATA[Mindless drivel or useful tool? How social media impacts UK pupils' lives]]></title>
+            <description><![CDATA[School pupils react to the government's plans to ban under-16s from using social media from next year]]></description>
+            <link>https://www.bbc.co.uk/news/videos/cm1742ewy0x0o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cm1742ewy0x0o#1</guid>
+            <pubDate>Tue, 08 Dec 2026 15:07:37 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e266/live/a2068650-f317-11f1-99a1-253766e7ad8b.jpg"/>
         </item>
         <item>
             <title><![CDATA[Lauren Laverne to step down as Desert Island Discs host ]]></title>
             <description><![CDATA[After eight years as presenter, she is due to host her last edition on 20 December.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cq0742k85kz9o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq0742k85kz9o#1</guid>
-            <pubDate>Tue, 08 Dec 2026 14:33:47 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82a7/live/7e7ff800-f313-11f1-88b9-059a8c8889e3.jpg"/>
+            <pubDate>Tue, 08 Dec 2026 15:17:25 GMT</pubDate>
+            <media:thumbnail width="240" height="160" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f113/live/71b72a30-f318-11f1-a094-5fdc692f3e33.jpg"/>
         </item>
         <item>
             <title><![CDATA[Double killer admits murdering security guard at shopping centre]]></title>
@@ -88,7 +88,7 @@
         </item>
         <item>
             <title><![CDATA[Alexandria Ocasio-Cortez to run for Senate in 2028]]></title>
-            <description><![CDATA[The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire. ]]></description>
+            <description><![CDATA[She is seeking to replace Senate Minority Leader Chuck Schumer, who recently announced he will retire. ]]></description>
             <link>https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo#1</guid>
             <pubDate>Tue, 08 Dec 2026 14:10:15 GMT</pubDate>
@@ -127,14 +127,6 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6fec/live/599306b0-f271-11f1-bd79-bb64d71299ee.png"/>
         </item>
         <item>
-            <title><![CDATA[A conversion practices ban is long awaited - why is there debate over what it should cover?]]></title>
-            <description><![CDATA[If a ban on conversion practices becomes law, those guilty could face up to five years in jail.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o#2</guid>
-            <pubDate>Tue, 08 Dec 2026 12:52:52 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9920/live/78878ed0-ef09-11f1-99b6-a35a62fa4264.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[How will the under-16s social media ban work?]]></title>
             <description><![CDATA[When will the social media ban come in, what's included, how will age checks work and other questions answered.]]></description>
             <link>https://www.bbc.co.uk/news/articles/ckn90qz0e4lyo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -143,20 +135,28 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/14e9/live/a2dfedd0-f300-11f1-99a1-253766e7ad8b.jpg"/>
         </item>
         <item>
+            <title><![CDATA[From Swansea to Sweden - the Cinderella story of a Welsh woman who became a Nordic princess]]></title>
+            <description><![CDATA[Princess Lilian's romance with husband Prince Bertil became one of Sweden's best-known love stories.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cr0qj9p57ddwo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cr0qj9p57ddwo#2</guid>
+            <pubDate>Tue, 08 Dec 2026 06:07:50 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b820/live/24dc6300-f229-11f1-9783-c7064e7ae82a.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[A conversion practices ban is long awaited - why is there debate over what it should cover?]]></title>
+            <description><![CDATA[If a ban on conversion practices becomes law, those guilty could face up to five years in jail.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqlyk39z0lx8o#2</guid>
+            <pubDate>Tue, 08 Dec 2026 12:52:52 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9920/live/78878ed0-ef09-11f1-99b6-a35a62fa4264.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[How Selena Gomez fell in love with London while filming Only Murders]]></title>
             <description><![CDATA[The US actress - as well as Steve Martin and Martin Short - speak to the BBC about filming Only Murders in the Building during a London heatwave.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cm174v8q74dqo?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm174v8q74dqo#2</guid>
             <pubDate>Tue, 08 Dec 2026 01:05:23 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f0c/live/3d091ef0-f305-11f1-99a1-253766e7ad8b.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Parts of the UK have gone a week without sunshine - when will it return?]]></title>
-            <description><![CDATA[The start of December has left many parts of the UK with very little recorded sunshine, if any at all.]]></description>
-            <link>https://www.bbc.co.uk/weather/articles/c61wr4lg83d5o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/weather/articles/c61wr4lg83d5o#2</guid>
-            <pubDate>Tue, 08 Dec 2026 01:32:27 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb78/live/85abc2c0-f2d8-11f1-99b6-a35a62fa4264.jpg"/>
         </item>
         <item>
             <title><![CDATA[Girl awarded George Cross for heroism during Southport attack]]></title>
