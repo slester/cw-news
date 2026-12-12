@@ -9,7 +9,7 @@
             <link>https://www.bbc.co.uk/news</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 12 Dec 2026 18:47:47 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 12 Dec 2026 19:28:44 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
@@ -31,6 +31,15 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b63b/live/8b514250-f624-11f1-96c0-674ea22168dc.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Lacey Turner forced to withdraw from Strictly after injury]]></title>
+            <description><![CDATA[The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.
+]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm62p9gw82kyo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm62p9gw82kyo#1</guid>
+            <pubDate>Sat, 12 Dec 2026 19:24:56 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c4a/live/34bf2a00-f661-11f1-8195-9b194497d3ab.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[BBC's enemies 'very strong', says former boss as he urges 'reasoned debate' on funding]]></title>
             <description><![CDATA[Former director general Lord Hall backed proposals for a household levy to fund the corporation]]></description>
             <link>https://www.bbc.co.uk/news/articles/cvwy0lxn91ljo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -43,16 +52,8 @@
             <description><![CDATA[Bart De Wever quits after months of failed negotiations over the country's budget.]]></description>
             <link>https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c9772g3v4ng6o#1</guid>
-            <pubDate>Sat, 12 Dec 2026 17:15:24 GMT</pubDate>
+            <pubDate>Sat, 12 Dec 2026 19:03:04 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fff/live/a12ce590-f640-11f1-833f-a5afe60d6389.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Arrest made over Strictly Come Dancing lewd noises]]></title>
-            <description><![CDATA[Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arrested.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo#1</guid>
-            <pubDate>Sat, 12 Dec 2026 16:45:54 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a68/live/269a18a0-f647-11f1-998e-cbcd9eefb829.png"/>
         </item>
         <item>
             <title><![CDATA[Serbia explosion survivors describe waking to screams and blasts rocking homes]]></title>
@@ -95,6 +96,14 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/55cc/live/edd43d30-f61d-11f1-86ec-f5133ef2b269.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Arrest made over Strictly Come Dancing lewd noises]]></title>
+            <description><![CDATA[Lancashire Police says a 38-year-old man, from Gravesend, Kent, has been arrested.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw33g0m0zmgeo#3</guid>
+            <pubDate>Sat, 12 Dec 2026 16:45:54 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a68/live/269a18a0-f647-11f1-998e-cbcd9eefb829.png"/>
+        </item>
+        <item>
             <title><![CDATA[Outdated 'no water' advice for surgery patients scrapped by NHS]]></title>
             <description><![CDATA[Rather than stopping all fluid intake two hours before surgery, most patients will now be allowed to sip water right up to going under the knife, say new guidelines.]]></description>
             <link>https://www.bbc.co.uk/news/articles/c8zx9qzlpwk9o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -117,14 +126,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c81dvyl5w21qo#3</guid>
             <pubDate>Sat, 12 Dec 2026 14:05:00 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbce/live/d24040e0-f632-11f1-bbc1-63997c6f5d9c.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[UK set for exceptionally mild week as temperatures could soar to 17C]]></title>
-            <description><![CDATA[After the recent cold snap, temperatures are expected to rise over the weekend with some exceptionally mild weather early next week, as Simon King explains.]]></description>
-            <link>https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/weather/articles/c8g46w9rrr04o#3</guid>
-            <pubDate>Sat, 12 Dec 2026 01:03:27 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e3e7/live/b4cd3d80-f559-11f1-a3b0-edb0cfb0b68a.jpg"/>
         </item>
         <item>
             <title><![CDATA[Gotye sues Doechii over sample from Somebody That I Used To Know]]></title>
@@ -199,12 +200,28 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/254a/live/2acf9930-ded3-11f1-b441-2b33b063138f.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Liverpool's goal-scoring problems prove costly for Iraola]]></title>
+            <description><![CDATA[Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro#9</guid>
+            <pubDate>Sat, 12 Dec 2026 19:03:24 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1935/live/68b8b550-f653-11f1-9ab6-f7189ec9eaff.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Drayton enjoys dream debut after ditching golf for darts]]></title>
             <description><![CDATA[Scratch golfer Jack Drayton makes dream debut at the World Darts Championship with 3-0 win over Cameron Menzies as 16-year-old Kaya Baysal impresses in defeat]]></description>
             <link>https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/darts/articles/crq5v600x54zo#9</guid>
             <pubDate>Sat, 12 Dec 2026 17:32:53 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbf3/live/3bff3280-f646-11f1-998e-cbcd9eefb829.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA['Pathetic' and 'humiliating' - pressure increases on O'Neil after loss]]></title>
+            <description><![CDATA[Ipswich's defending against Newcastle is described as "pathetic" and "humiliating" as pressure increases on boss Gary O'Neil following their latest loss.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo#9</guid>
+            <pubDate>Sat, 12 Dec 2026 18:51:30 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/deb1/live/095be100-f657-11f1-9ab6-f7189ec9eaff.jpg"/>
         </item>
         <item>
             <title><![CDATA[Fury and Joshua - the end of an era, but not the farewell boxing wanted]]></title>
