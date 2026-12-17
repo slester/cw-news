@@ -9,7 +9,7 @@
             <link>https://www.bbc.co.uk/news</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 10:21:12 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 10:53:19 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
@@ -19,7 +19,7 @@
             <description><![CDATA[The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo#1</guid>
-            <pubDate>Thu, 17 Dec 2026 10:20:02 GMT</pubDate>
+            <pubDate>Thu, 17 Dec 2026 10:47:52 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f98/live/4e341790-f7a4-11f1-8195-9b194497d3ab.jpg"/>
         </item>
         <item>
@@ -87,6 +87,14 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9eb1/live/24f1f360-f967-11f1-aa4a-73337801dd7a.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Two catchy songs, one familiar tune and a $10m dispute]]></title>
+            <description><![CDATA[The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use of his song Somebody That I Used to Know.]]></description>
+            <link>https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cqe877nn938no#1</guid>
+            <pubDate>Thu, 17 Dec 2026 01:51:07 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee0b/live/a9e08420-f9bb-11f1-b462-6bbda1ac84cb.jpg"/>
+        </item>
+        <item>
             <title><![CDATA['I panic at parties': How to cope with social anxiety at Christmas]]></title>
             <description><![CDATA[While Christmas is often an exciting time, for those with social anxiety it can be stressful to navigate.]]></description>
             <link>https://www.bbc.co.uk/news/articles/c6d71p8139wwo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -143,6 +151,14 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c66/live/1c555c60-f485-11f1-aca7-67635249aad1.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Man charged over 'targeted' hit-and-run death of social media influencer]]></title>
+            <description><![CDATA[Peter Yuill was a self-styled survivalist who posted videos on social media under the name Scottish Survival Expert.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/ckqx554110xyo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckqx554110xyo#4</guid>
+            <pubDate>Thu, 17 Dec 2026 08:34:06 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37f3/live/646e3d10-fa06-11f1-9bd3-41cc38a77406.png"/>
+        </item>
+        <item>
             <title><![CDATA[NHS warns 'critically low' blood stocks could lead to surgery cancellations]]></title>
             <description><![CDATA[O negative, B negative and Ro blood types are in short supply with officials urging donors to book appointments.]]></description>
             <link>https://www.bbc.co.uk/news/articles/ck8688q10nv7o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -175,22 +191,6 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c5d8/live/96b01b40-e7fa-11f1-a094-5fdc692f3e33.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Rapper Doechii blames record label in lawsuit over Somebody That I Used to Know sample]]></title>
-            <description><![CDATA[The BBC's Shaimaa Khalil breaks down the latest on the lawsuit between Gotye and Doechii over the use his song Somebody That I Used to Know.]]></description>
-            <link>https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cqe877nn938no#4</guid>
-            <pubDate>Thu, 17 Dec 2026 01:51:07 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee0b/live/a9e08420-f9bb-11f1-b462-6bbda1ac84cb.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Met Police to patrol near mosques and Islamic schools after email threat]]></title>
-            <description><![CDATA[The Met said the email "clearly intended to cause harm and fear" but there was no evidence of an imminent actual threat.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c9ly447ve481o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c9ly447ve481o#4</guid>
-            <pubDate>Thu, 17 Dec 2026 04:15:58 GMT</pubDate>
-            <media:thumbnail width="240" height="129" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d08b/live/4280ea00-f9ce-11f1-83aa-1be806eb3ef7.png"/>
-        </item>
-        <item>
             <title><![CDATA[Download now]]></title>
             <description><![CDATA[Top stories, breaking news, live reporting, and follow news topics that match your interests]]></description>
             <link>https://www.bbc.co.uk/news/articles/c32l4j47275eo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -207,12 +207,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/506c/live/e4fce9c0-f341-11f1-99a1-253766e7ad8b.jpg"/>
         </item>
         <item>
-            <title><![CDATA[I've always been called slow & now I know why - Joyce]]></title>
-            <description><![CDATA[Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in "hard mode".]]></description>
-            <link>https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno#8</guid>
-            <pubDate>Thu, 17 Dec 2026 06:20:18 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7953/live/c38b72a0-f889-11f1-9640-53a78e398cb4.jpg"/>
+            <title><![CDATA[McIlroy goes close to hole-in-one with putter]]></title>
+            <description><![CDATA[Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.]]></description>
+            <link>https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o#8</guid>
+            <pubDate>Thu, 17 Dec 2026 10:44:15 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7c5b/live/48571af0-fa03-11f1-8fa1-a54610e984de.jpg"/>
         </item>
         <item>
             <title><![CDATA[Earps saves five penalties in London City shootout win]]></title>
@@ -223,11 +223,19 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f79/live/91c8a050-f9fe-11f1-8fa1-a54610e984de.jpg"/>
         </item>
         <item>
+            <title><![CDATA[I've always been called slow & now I know why - Joyce]]></title>
+            <description><![CDATA[Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in "hard mode".]]></description>
+            <link>https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno#8</guid>
+            <pubDate>Thu, 17 Dec 2026 06:20:18 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7953/live/c38b72a0-f889-11f1-9640-53a78e398cb4.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Allianz Stadium to stage more events to boost revenue]]></title>
             <description><![CDATA[The RFU says the decision to bring additional non-sporting events to Allianz Stadium will bring "meaningful benefits" for both England rugby and the local area.]]></description>
             <link>https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/rugby-union/articles/cvwy00663nwro#8</guid>
-            <pubDate>Thu, 17 Dec 2026 07:43:18 GMT</pubDate>
+            <pubDate>Thu, 17 Dec 2026 10:52:11 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/127a/live/323260c0-f9e7-11f1-8ddd-87ce3ee87c38.jpg"/>
         </item>
         <item>
@@ -237,14 +245,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cm20qyn31l4zo#8</guid>
             <pubDate>Thu, 17 Dec 2026 09:55:54 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cfb7/live/acf608b0-f4b1-11f1-adce-d13ac0b54061.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Australia v New Zealand - second Test scorecard]]></title>
-            <description><![CDATA[Latest scorecard as Australia face New Zealand in the second Test in Adelaide.]]></description>
-            <link>https://www.bbc.co.uk/sport/cricket/scorecard/e-237190?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/cricket/scorecard/e-237190#8</guid>
-            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1ac/live/73f72240-f701-11f1-a177-cdd300155b36.png"/>
         </item>
     </channel>
 </rss>
