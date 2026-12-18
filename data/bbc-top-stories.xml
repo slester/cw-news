@@ -9,7 +9,7 @@
             <link>https://www.bbc.co.uk/news</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 18 Dec 2026 09:57:42 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 10:27:36 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
@@ -31,7 +31,7 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4580/live/080e3b20-fa64-11f1-8fdb-85c4c29a2888.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Analysis: Trump faces onslaught from Congress in preview of what's to come]]></title>
+            <title><![CDATA[Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down]]></title>
             <description><![CDATA[Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.]]></description>
             <link>https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o#1</guid>
@@ -63,12 +63,20 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9e86/live/80c0f6b0-fa0b-11f1-83aa-1be806eb3ef7.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Grand Theft Auto VI release boosts UK retail sales]]></title>
+            <title><![CDATA[Flood of console sales for GTA 6 drives up UK retail activity]]></title>
             <description><![CDATA[Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.]]></description>
             <link>https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o#1</guid>
-            <pubDate>Fri, 18 Dec 2026 09:26:43 GMT</pubDate>
+            <pubDate>Fri, 18 Dec 2026 10:04:56 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d625/live/51af4ca0-faba-11f1-ae35-e9a3296410f4.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Girlfriend choosing my new eyes, says blind BBC journalist after rare surgery]]></title>
+            <description><![CDATA[The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwdr117m45pvo#1</guid>
+            <pubDate>Fri, 18 Dec 2026 10:22:03 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fbd9/live/535a2530-fab4-11f1-911a-e113cdce18ed.jpg"/>
         </item>
         <item>
             <title><![CDATA[Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed]]></title>
@@ -79,14 +87,6 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/67e9/live/3f1e8540-fab7-11f1-911a-e113cdce18ed.jpg"/>
         </item>
         <item>
-            <title><![CDATA[UK's first plastic wet wipes ban begins in Wales but enforcement is limited]]></title>
-            <description><![CDATA[Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw1mddpmd47po#1</guid>
-            <pubDate>Fri, 18 Dec 2026 06:03:26 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c31/live/f8b12a10-fab9-11f1-b462-6bbda1ac84cb.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Drivers risking lives for online views at illegal street races and car meets, police warn]]></title>
             <description><![CDATA[Car meets where people take huge risks can have lethal consequences. The police say they must be stopped.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cm8e08nerdz7o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -95,12 +95,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/327b/live/22f89710-faa9-11f1-83aa-1be806eb3ef7.png"/>
         </item>
         <item>
-            <title><![CDATA[With one week to go will there be snow this Christmas?]]></title>
-            <description><![CDATA[The Christmas Day forecast is not yet set in stone, but does it look like snow will be likely or not? BBC Weather Presenter Matt Taylor offers his expertise. ]]></description>
-            <link>https://www.bbc.co.uk/weather/articles/cq4gnne4p849o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/weather/articles/cq4gnne4p849o#1</guid>
-            <pubDate>Fri, 18 Dec 2026 00:37:14 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37d3/live/4abd2800-fa0f-11f1-83aa-1be806eb3ef7.jpg"/>
+            <title><![CDATA[UK's first plastic wet wipes ban begins in Wales but enforcement is limited]]></title>
+            <description><![CDATA[Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw1mddpmd47po#1</guid>
+            <pubDate>Fri, 18 Dec 2026 06:03:26 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c31/live/f8b12a10-fab9-11f1-b462-6bbda1ac84cb.jpg"/>
         </item>
         <item>
             <title><![CDATA[This year's whimsical Christmas trend is easy to create at home - here's how]]></title>
@@ -163,7 +163,7 @@
             <description><![CDATA[Congress members say the question of a border poll is "here to stay" - but the UK rejects the calls.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cqm2554vnlgzo?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqm2554vnlgzo#4</guid>
-            <pubDate>Fri, 18 Dec 2026 09:30:47 GMT</pubDate>
+            <pubDate>Fri, 18 Dec 2026 10:13:33 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/34af/live/be7576b0-fac0-11f1-ae35-e9a3296410f4.jpg"/>
         </item>
         <item>
@@ -173,6 +173,14 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmwy001w1v41o#4</guid>
             <pubDate>Fri, 18 Dec 2026 06:19:04 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e77c/live/38d01580-fa1e-11f1-a380-ff5aea4ad335.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[With one week to go will there be snow this Christmas?]]></title>
+            <description><![CDATA[The Christmas Day forecast is not yet set in stone, but does it look like snow will be likely or not? BBC Weather Presenter Matt Taylor offers his expertise. ]]></description>
+            <link>https://www.bbc.co.uk/weather/articles/cq4gnne4p849o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/weather/articles/cq4gnne4p849o#4</guid>
+            <pubDate>Fri, 18 Dec 2026 00:37:14 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48c/live/ec0a0220-facb-11f1-857b-116d6e26972c.jpg"/>
         </item>
         <item>
             <title><![CDATA[Anthropic unveils hundreds of potential biological AI discoveries]]></title>
@@ -189,14 +197,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm3eglnlvn8po#4</guid>
             <pubDate>Fri, 18 Dec 2026 03:13:59 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f411/live/d4d5ac80-fa8a-11f1-bcc1-a7cb12f72d56.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Swim coach sex case missing from major safeguarding review]]></title>
-            <description><![CDATA[Swim England widens a review after cases missed include a coach who had sex with two teenage girls.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cm2l5pv8zg7ro?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm2l5pv8zg7ro#4</guid>
-            <pubDate>Fri, 18 Dec 2026 06:14:58 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c37/live/b090d4d0-f3c3-11f1-aa6d-cfaee771ca81.png"/>
         </item>
         <item>
             <title><![CDATA[Download now]]></title>
@@ -247,6 +247,14 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c340/live/f9f2ea30-f9fb-11f1-8fa1-a54610e984de.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Ferrari fire head of track engineering Togninalli]]></title>
+            <description><![CDATA[Ferrari fire Matteo Togninalli from his position as head of track engineering.]]></description>
+            <link>https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo#8</guid>
+            <pubDate>Fri, 18 Dec 2026 10:23:24 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afa4/live/2fac7620-facc-11f1-8681-e74b0f3b9c42.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Brazil striker Endrick wants to leave Real Madrid]]></title>
             <description><![CDATA[Striker Endrick, who has started only two game for Real Madrid this season, says: "I hope to leave in January or late December so I can play again."]]></description>
             <link>https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -261,14 +269,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o#8</guid>
             <pubDate>Thu, 17 Dec 2026 23:16:12 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a7bc/live/0439ddc0-fa68-11f1-857b-116d6e26972c.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Sutton's predictions v Mr Blobby & The Wild Things]]></title>
-            <description><![CDATA[BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o#8</guid>
-            <pubDate>Thu, 17 Dec 2026 17:35:39 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/78ae/live/1f0aba90-f976-11f1-857b-116d6e26972c.jpg"/>
         </item>
     </channel>
 </rss>
