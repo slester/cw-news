@@ -9,17 +9,25 @@
             <link>https://www.bbc.co.uk/news</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Tue, 22 Dec 2026 10:39:12 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 11:21:48 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
         <ttl>15</ttl>
         <item>
-            <title><![CDATA[Rape charity 'inundated' with calls after Joanne Young case]]></title>
+            <title><![CDATA[Sixth man jailed for sexual abuse of Joanne Young]]></title>
+            <description><![CDATA[Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cjqllvyeql4yo#1</guid>
+            <pubDate>Tue, 22 Dec 2026 11:20:18 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7609/live/589fcb20-fdf8-11f1-857b-116d6e26972c.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Cases like Joanne Young 'more common than previously thought', rape charity says]]></title>
             <description><![CDATA[Rape Crisis warns that cases where women are drugged and abused are "significantly more common than we previously thought".]]></description>
             <link>https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo#1</guid>
-            <pubDate>Tue, 22 Dec 2026 09:42:03 GMT</pubDate>
+            <pubDate>Tue, 22 Dec 2026 11:15:34 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e74d/live/d254d580-fde1-11f1-b2ba-512104b4ad08.png"/>
         </item>
         <item>
@@ -55,14 +63,6 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2cd/live/03848cb0-fb06-11f1-857b-116d6e26972c.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Key baby checks carried out by less qualified staff in parts of England, analysis finds]]></title>
-            <description><![CDATA[Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o#1</guid>
-            <pubDate>Tue, 22 Dec 2026 00:08:36 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/039d/live/54482bb0-fd46-11f1-846a-eb263a05727a.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Seven of the biggest scientific discoveries this year - and an exclusive reveal]]></title>
             <description><![CDATA[From tiny particles to ancient shipwrecks, the year has given us plenty of discoveries to celebrate.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cwlym70y08n7o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -71,12 +71,20 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Key baby checks carried out by less qualified staff in parts of England, analysis finds]]></title>
+            <description><![CDATA[Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o#1</guid>
+            <pubDate>Tue, 22 Dec 2026 00:08:36 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/039d/live/54482bb0-fd46-11f1-846a-eb263a05727a.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Thousands watch winter solstice Stonehenge sunrise]]></title>
             <description><![CDATA[The first sunrise after the shortest day of the year was met with cheering crowds and druid ceremonies.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cqzjj9e9jm8do?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqzjj9e9jm8do#1</guid>
             <pubDate>Tue, 22 Dec 2026 09:39:18 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/184b/live/60ad0320-fde7-11f1-857b-116d6e26972c.jpg"/>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc0c/live/14e1fc60-fdf7-11f1-83aa-1be806eb3ef7.jpg"/>
         </item>
         <item>
             <title><![CDATA[Iranians tell of escalating torture and executions]]></title>
@@ -87,20 +95,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d962/live/0c593000-fd3d-11f1-bbf3-2f61110603a9.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Mahmood's immigration rules threaten future of science in UK, academics warn]]></title>
-            <description><![CDATA[More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c5y44dn09g93o#1</guid>
-            <pubDate>Tue, 22 Dec 2026 08:59:04 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16e6/live/89ec86c0-fdba-11f1-a178-a59b0bd09e0f.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Hundreds of thousands lose power in US as winter storm threatens Christmas travel]]></title>
-            <description><![CDATA[More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.]]></description>
+            <description><![CDATA[Further rain, snow, and powerful winds are forecast on Tuesday as millions try to make journeys for Christmas.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq6228l377mdo#1</guid>
-            <pubDate>Tue, 22 Dec 2026 03:36:05 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3275/live/c4a998f0-fdd0-11f1-83aa-1be806eb3ef7.jpg"/>
+            <pubDate>Tue, 22 Dec 2026 10:46:00 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d330/live/e7fa0070-fdf2-11f1-aeca-836e7cd560a6.jpg"/>
         </item>
         <item>
             <title><![CDATA[UK government borrows less than expected in November]]></title>
@@ -207,6 +207,14 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9871/live/5891fd00-fd8b-11f1-b462-6bbda1ac84cb.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Mahmood's immigration rules threaten future of science in UK, academics warn]]></title>
+            <description><![CDATA[More than 100 scientists write to the home secretary urging her to reconsider changes to Indefinite Leave to Remain.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c5y44dn09g93o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c5y44dn09g93o#5</guid>
+            <pubDate>Tue, 22 Dec 2026 08:59:04 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16e6/live/89ec86c0-fdba-11f1-a178-a59b0bd09e0f.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Top Democrat says a US invasion of Cuba would be an 'invitation to disaster']]></title>
             <description><![CDATA[Military action, which some believe may happen soon, could lead to a costly occupation, the incoming chairman of the Senate Armed Services Committee tells the BBC.]]></description>
             <link>https://www.bbc.co.uk/news/articles/ckddd7d41nljo?at_medium=RSS&amp;at_campaign=rss</link>
@@ -221,14 +229,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo#5</guid>
             <pubDate>Tue, 22 Dec 2026 09:11:43 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4731/live/b84b6b70-fde3-11f1-b2ba-512104b4ad08.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace]]></title>
-            <description><![CDATA[Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo#5</guid>
-            <pubDate>Mon, 21 Dec 2026 22:44:35 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg"/>
         </item>
         <item>
             <title><![CDATA[US passes bill to ban prediction market bets on death and war]]></title>
@@ -271,20 +271,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0af/live/0e806240-fdec-11f1-aeca-836e7cd560a6.jpg"/>
         </item>
         <item>
-            <title><![CDATA[One rushed and one overturned - Aston Villa's red-card chaos]]></title>
-            <description><![CDATA[They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo#9</guid>
-            <pubDate>Tue, 22 Dec 2026 00:06:14 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb2f/live/cde848b0-fd96-11f1-857b-116d6e26972c.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Catchin' Sachin - predicting when Root might break run-scoring record]]></title>
-            <description><![CDATA[With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.]]></description>
-            <link>https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o#9</guid>
-            <pubDate>Tue, 22 Dec 2026 07:53:04 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b152/live/bbb81120-fd41-11f1-857b-116d6e26972c.png"/>
+            <title><![CDATA[With Smith set to return, what are England's options?]]></title>
+            <description><![CDATA[With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.]]></description>
+            <link>https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo#9</guid>
+            <pubDate>Tue, 22 Dec 2026 10:52:44 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/598a/live/61e17560-fdf0-11f1-aeca-836e7cd560a6.jpg"/>
         </item>
         <item>
             <title><![CDATA[Fraser-McGurk hits fastest Big Bash century off 32 balls]]></title>
@@ -295,12 +287,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4246/live/7ba90dc0-fde9-11f1-aeca-836e7cd560a6.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Self, 17, wins thriller but Aspinall out of Worlds]]></title>
-            <description><![CDATA[Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.]]></description>
-            <link>https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o#9</guid>
-            <pubDate>Mon, 21 Dec 2026 23:15:30 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2499/live/9ae41f10-fd92-11f1-9c9f-3f809446a442.jpg"/>
+            <title><![CDATA[Man City appeal hearing concludes - this is what happens now]]></title>
+            <description><![CDATA[It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Manchester City?]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo#9</guid>
+            <pubDate>Tue, 22 Dec 2026 10:39:11 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg"/>
         </item>
         <item>
             <title><![CDATA[The teenager capped by three countries and tipped to replace Kane]]></title>
@@ -309,6 +301,14 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o#9</guid>
             <pubDate>Tue, 22 Dec 2026 07:31:03 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17b3/live/c0da2760-fad0-11f1-8681-e74b0f3b9c42.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[One rushed and one overturned - Aston Villa's red-card chaos]]></title>
+            <description><![CDATA[They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo#9</guid>
+            <pubDate>Tue, 22 Dec 2026 00:06:14 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb2f/live/cde848b0-fd96-11f1-857b-116d6e26972c.jpg"/>
         </item>
         <item>
             <title><![CDATA['I used to dread Christmas' - an athlete's experience of festive challenges]]></title>
