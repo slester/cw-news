@@ -9,7 +9,7 @@
             <link>https://www.bbc.co.uk/news</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 23 Dec 2026 10:42:24 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 23 Dec 2026 11:21:39 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
@@ -20,7 +20,7 @@
             <link>https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/videos/cmzxxdr3p9ego#1</guid>
             <pubDate>Wed, 23 Dec 2026 05:21:15 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ae51/live/b2cb4150-fe80-11f1-903c-8ff8f294da8d.jpg"/>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b976/live/af683a30-fec2-11f1-857b-116d6e26972c.jpg"/>
         </item>
         <item>
             <title><![CDATA[Russian strikes kill at least 10 in Ukraine on eve of Christmas ceasefire ]]></title>
@@ -47,12 +47,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f2d5/live/450d3510-fdfe-11f1-b462-6bbda1ac84cb.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world]]></title>
-            <description><![CDATA[Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo#1</guid>
-            <pubDate>Tue, 22 Dec 2026 21:55:49 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bda3/live/414fb740-fe53-11f1-912d-07df3ec805f9.jpg"/>
+            <title><![CDATA[Pet owners given more information on vet costs as reforms kick in]]></title>
+            <description><![CDATA[Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans]]></description>
+            <link>https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o#1</guid>
+            <pubDate>Wed, 23 Dec 2026 10:39:00 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f1a9/live/6905c760-feb8-11f1-8616-5ba28c9fafb4.jpg"/>
         </item>
         <item>
             <title><![CDATA[Mistletoe claims world record for its super-sized genome]]></title>
@@ -63,20 +63,20 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7131/live/021d8bf0-f940-11f1-8195-9b194497d3ab.jpg"/>
         </item>
         <item>
-            <title><![CDATA[UK renews calls for release of Jimmy Lai following reports of hospitalisation]]></title>
+            <title><![CDATA[Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world]]></title>
+            <description><![CDATA[Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo#1</guid>
+            <pubDate>Tue, 22 Dec 2026 21:55:49 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bda3/live/414fb740-fe53-11f1-912d-07df3ec805f9.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[UK renews calls for release of Jimmy Lai following reports he is in hospital]]></title>
             <description><![CDATA[Jimmy Lai's family have repeatedly warned about his deteriorating health during his years spent behind bars.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo#1</guid>
             <pubDate>Wed, 23 Dec 2026 08:04:26 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[No immediate plan for further military action in Iran, says Trump after Eisenkot meeting]]></title>
-            <description><![CDATA[In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o#1</guid>
-            <pubDate>Wed, 23 Dec 2026 06:15:28 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg"/>
         </item>
         <item>
             <title><![CDATA[Girl, 12, finds 700,000-year-old mammoth tooth]]></title>
@@ -116,7 +116,7 @@
             <link>https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmeww1742pv7o#2</guid>
             <pubDate>Wed, 23 Dec 2026 04:51:32 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e614/live/dc588ea0-fe86-11f1-886c-c5c2626c636f.jpg"/>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d327/live/50eff320-febe-11f1-b629-6b90790b66f4.jpg"/>
         </item>
         <item>
             <title><![CDATA[In pictures: Legendary actor and director's life on screen and off]]></title>
@@ -191,12 +191,12 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f391/live/48799b10-feb9-11f1-b629-6b90790b66f4.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Trump confirms deal to sell historic property near White House to his library foundation]]></title>
-            <description><![CDATA[Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo#5</guid>
-            <pubDate>Wed, 23 Dec 2026 01:08:35 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb18/live/1f293ae0-fe5f-11f1-87cb-bf3be5f69e8b.jpg"/>
+            <title><![CDATA[No immediate plan for further military action in Iran, says Trump after Eisenkot meeting]]></title>
+            <description><![CDATA[In his first meeting with the US president, the new Israeli prime minister described Trump as the "best friend of Israel".]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o#5</guid>
+            <pubDate>Wed, 23 Dec 2026 10:59:03 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg"/>
         </item>
         <item>
             <title><![CDATA[Serbia's student movement finally agrees choice for PM two months after ousting Vučić]]></title>
@@ -235,8 +235,8 @@
             <description><![CDATA[Kenya has had a total of nine cases and two deaths, all linked to the first infection.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqm22902kn23o#5</guid>
-            <pubDate>Wed, 23 Dec 2026 09:34:19 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/97d6/live/ff938440-fea6-11f1-9254-ef00a0bb8b1e.jpg"/>
+            <pubDate>Wed, 23 Dec 2026 11:09:01 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b22a/live/43ede250-fec2-11f1-b629-6b90790b66f4.png"/>
         </item>
         <item>
             <title><![CDATA[Exceptionally mild weather could break Christmas temperature records]]></title>
@@ -245,14 +245,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/weather/articles/ck300l8rm0reo#6</guid>
             <pubDate>Wed, 23 Dec 2026 10:18:11 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d3ea/live/120bbd00-fe1a-11f1-8a12-ff4890b186c7.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[When are roads busiest and have I missed the last post? Your essential guide to Christmas]]></title>
-            <description><![CDATA[From roads and supermarkets to GPs and dentists, here's all you need to know about the Christmas and New Year period.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c6n839e57d0no?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c6n839e57d0no#6</guid>
-            <pubDate>Sat, 19 Dec 2026 15:32:24 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c66/live/1c555c60-f485-11f1-aca7-67635249aad1.jpg"/>
         </item>
         <item>
             <title><![CDATA[Download now]]></title>
