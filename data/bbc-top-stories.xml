@@ -9,18 +9,18 @@
             <link>https://www.bbc.co.uk/news</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 24 Dec 2026 10:49:35 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 24 Dec 2026 11:21:11 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
         <ttl>15</ttl>
         <item>
-            <title><![CDATA[Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment]]></title>
-            <description><![CDATA[Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/c9m228j70d4go#1</guid>
-            <pubDate>Thu, 24 Dec 2026 08:44:03 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df9c/live/76a57e50-fee1-11f1-9964-5fae67907ab3.jpg"/>
+            <title><![CDATA[Ukraine and European allies call for 48-hour truce to extend into January]]></title>
+            <description><![CDATA[Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmvggevxrdzno#1</guid>
+            <pubDate>Thu, 24 Dec 2026 10:53:36 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/86b8/live/1955d020-ff8a-11f1-9dfe-497ae87e6995.jpg"/>
         </item>
         <item>
             <title><![CDATA[Drone restrictions introduced at over 150 UK defence sites]]></title>
@@ -191,11 +191,11 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2835/live/d29c48c0-f891-11f1-a177-cdd300155b36.png"/>
         </item>
         <item>
-            <title><![CDATA[Severe weather sweeps across US on busiest travel day before Christmas]]></title>
-            <description><![CDATA[Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south. ]]></description>
+            <title><![CDATA[A stormy Christmas Eve and more travel disruption ahead for millions of Americans ]]></title>
+            <description><![CDATA[The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.]]></description>
             <link>https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckgjj77x61neo#5</guid>
-            <pubDate>Thu, 24 Dec 2026 01:46:12 GMT</pubDate>
+            <pubDate>Thu, 24 Dec 2026 11:15:33 GMT</pubDate>
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg"/>
         </item>
         <item>
@@ -271,12 +271,20 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddbb/live/bec13990-f419-11f1-a177-cdd300155b36.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Premier League cult heroes - tell us your stories]]></title>
-            <description><![CDATA[Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro#9</guid>
-            <pubDate>Thu, 24 Dec 2026 06:20:16 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png"/>
+            <title><![CDATA[Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season]]></title>
+            <description><![CDATA[Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o#9</guid>
+            <pubDate>Thu, 24 Dec 2026 07:57:18 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04c9/live/72741990-fef5-11f1-b2da-2b3f653cd9b4.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Norwich to appoint Tomasson as interim head coach]]></title>
+            <description><![CDATA[Norwich City will appoint Jon Dahl Tomasson as interim head coach while Philippe Clement undergoes treatment for cancer, the BBC understands.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do#9</guid>
+            <pubDate>Thu, 24 Dec 2026 10:36:58 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg"/>
         </item>
         <item>
             <title><![CDATA[Van Gerwen through but seeds tumble at Ally Pally]]></title>
@@ -295,14 +303,6 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/85b2/live/5d986ad0-e988-11f1-9d1c-4dcc8fcde666.jpg"/>
         </item>
         <item>
-            <title><![CDATA[West Brom 'great escape' hero Hoult dies aged 54]]></title>
-            <description><![CDATA[West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o#9</guid>
-            <pubDate>Wed, 23 Dec 2026 21:14:42 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b37/live/7a276660-ff13-11f1-aebd-79a7a320d3e1.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Weekly sports quiz: When were Man Utd last bottom at Christmas?]]></title>
             <description><![CDATA[How much attention have you paid to what's happened in the world of sport over the past seven days?]]></description>
             <link>https://www.bbc.co.uk/sport/articles/cmdeen04w042o?at_medium=RSS&amp;at_campaign=rss</link>
@@ -311,20 +311,20 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e799/live/ee663b20-febc-11f1-857b-116d6e26972c.png"/>
         </item>
         <item>
-            <title><![CDATA[Norwich to appoint Tomasson as interim head coach]]></title>
-            <description><![CDATA[Norwich City will appoint Jon Dahl Tomasson as interim head coach while Philippe Clement undergoes treatment for cancer, the BBC understands.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do#9</guid>
-            <pubDate>Thu, 24 Dec 2026 10:36:58 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg"/>
+            <title><![CDATA[Premier League cult heroes - tell us your stories]]></title>
+            <description><![CDATA[Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro#9</guid>
+            <pubDate>Thu, 24 Dec 2026 06:20:16 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png"/>
         </item>
         <item>
-            <title><![CDATA[Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season]]></title>
-            <description><![CDATA[Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o#9</guid>
-            <pubDate>Thu, 24 Dec 2026 07:57:18 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04c9/live/72741990-fef5-11f1-b2da-2b3f653cd9b4.jpg"/>
+            <title><![CDATA[West Brom 'great escape' hero Hoult dies aged 54]]></title>
+            <description><![CDATA[West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o#9</guid>
+            <pubDate>Wed, 23 Dec 2026 21:14:42 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b37/live/7a276660-ff13-11f1-aebd-79a7a320d3e1.jpg"/>
         </item>
     </channel>
 </rss>
