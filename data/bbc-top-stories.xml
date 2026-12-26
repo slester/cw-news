@@ -9,7 +9,7 @@
             <link>https://www.bbc.co.uk/news</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 26 Dec 2026 10:29:51 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 26 Dec 2026 10:54:06 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
@@ -23,20 +23,20 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/059e/live/aa107fb0-010c-11f2-854d-b36a61839c45.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Unlicensed betting sponsors to be banned from Premier League]]></title>
-            <description><![CDATA[Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo#1</guid>
-            <pubDate>Sat, 26 Dec 2026 06:07:10 GMT</pubDate>
-            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[Heavy rain and strong winds to disrupt Boxing Day plans]]></title>
             <description><![CDATA[After the exceptionally mild Christmas Day, heavy rain and strong winds could impact Boxing Day plans across the UK, as Simon King explains]]></description>
             <link>https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/weather/articles/cq1kkelz982mo#1</guid>
             <pubDate>Sat, 26 Dec 2026 10:09:42 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76c5/live/a1ede160-0111-11f2-b81a-f362390df9b6.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Unlicensed betting sponsors to be banned from Premier League]]></title>
+            <description><![CDATA[Gambling firms not licensed in the UK will be banned from sponsoring sports teams - including Premier League clubs - as part of a government crackdown.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cr5yyxjyqgppo#1</guid>
+            <pubDate>Sat, 26 Dec 2026 06:07:10 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a6a/live/612004c0-ff9e-11f1-ac92-95e673322aa2.jpg"/>
         </item>
         <item>
             <title><![CDATA[Man arrested on suspicion of Christmas Day murder]]></title>
@@ -119,7 +119,7 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dc38/live/56375430-00f9-11f2-b462-6bbda1ac84cb.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Japan's defence minister admits communication failures over soldier's death]]></title>
+            <title><![CDATA[Japan's defence minister admits failures over soldier's death]]></title>
             <description><![CDATA[The case of a young soldier allegedly beaten to death during a training session has shocked Japan.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cwy88y54lv9jo?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cwy88y54lv9jo#3</guid>
