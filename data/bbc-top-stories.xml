@@ -9,7 +9,7 @@
             <link>https://www.bbc.co.uk/news</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 30 Dec 2026 11:07:51 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 30 Dec 2026 11:45:27 GMT</lastBuildDate>
         <atom:link href="https://feeds.bbci.co.uk/news/rss.xml" rel="self" type="application/rss+xml"/>
         <copyright><![CDATA[Copyright: (C) British Broadcasting Corporation, see https://www.bbc.co.uk/usingthebbc/terms-of-use/#15metadataandrssfeeds for terms and conditions of reuse.]]></copyright>
         <language><![CDATA[en-gb]]></language>
@@ -48,7 +48,7 @@
         </item>
         <item>
             <title><![CDATA[Man charged with murder of woman in Dulwich]]></title>
-            <description><![CDATA[Tributes paid to Melanie Carew, 69, chair of tennis club found dead in Dulwich house.]]></description>
+            <description><![CDATA[Tributes are paid to Melanie Carew, 69, who was chair of the local tennis club.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmlyyj0w9ld4o#1</guid>
             <pubDate>Wed, 30 Dec 2026 10:28:17 GMT</pubDate>
@@ -87,12 +87,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b28d/live/6749b9e0-0426-11f2-9be4-255d8ae9759a.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Man in his 30s stabbed to death in south London]]></title>
-            <description><![CDATA[Police say a murder investigation is under way after a man is stabbed in Battersea.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o#1</guid>
-            <pubDate>Wed, 30 Dec 2026 10:02:41 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31d7/live/c43f45a0-0437-11f2-867a-3f6d23f2a099.jpg"/>
+            <title><![CDATA[Resident investigated after eight killed in German building collapse]]></title>
+            <description><![CDATA[A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cxvggedm53j8o#1</guid>
+            <pubDate>Wed, 30 Dec 2026 11:30:30 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a385/live/abb62910-0430-11f2-867a-3f6d23f2a099.jpg"/>
         </item>
         <item>
             <title><![CDATA[Eleven-year-old becomes Mongolia's top Buddhist leader]]></title>
@@ -103,12 +103,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5c3c/live/861cc6f0-0395-11f2-961e-b970dd85c568.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Returning Raducanu 'confident' but expects 'hiccups' after seven months out injured]]></title>
-            <description><![CDATA[Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.]]></description>
-            <link>https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do#1</guid>
-            <pubDate>Wed, 30 Dec 2026 09:34:42 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a68/live/a8b00310-0432-11f2-867a-3f6d23f2a099.jpg"/>
+            <title><![CDATA[Stolen Christmas presents tracked down by police and returned within two hours]]></title>
+            <description><![CDATA[The Bishop Auckland family's haul was returned on Christmas Day, according to Durham Police.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cm79982l7r3yo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cm79982l7r3yo#1</guid>
+            <pubDate>Wed, 30 Dec 2026 10:54:22 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ae/live/83684650-043a-11f2-867a-3f6d23f2a099.jpg"/>
         </item>
         <item>
             <title><![CDATA[New video games and industry trends to watch in 2027]]></title>
@@ -151,12 +151,28 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2552/live/08c9b400-0409-11f2-b462-6bbda1ac84cb.jpg"/>
         </item>
         <item>
+            <title><![CDATA[Returning Raducanu 'confident' but expects 'hiccups' after seven months out injured]]></title>
+            <description><![CDATA[Emma Raducanu says she feels confident in her body but expects "hiccups down the road" as she prepares to return to action after seven months out with injury.]]></description>
+            <link>https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do#4</guid>
+            <pubDate>Wed, 30 Dec 2026 09:34:42 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a68/live/a8b00310-0432-11f2-867a-3f6d23f2a099.jpg"/>
+        </item>
+        <item>
             <title><![CDATA[Isle of Barra faces empty supermarket shelves into the new year as ferries cancelled]]></title>
             <description><![CDATA[Islanders have faced shortages of milk, bread and fresh produce after bad weather and ferry cancellations left shop shelves bare for more than a week.]]></description>
             <link>https://www.bbc.co.uk/news/articles/ckp88y0j2e47o?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/ckp88y0j2e47o#4</guid>
             <pubDate>Wed, 30 Dec 2026 10:47:17 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9c2/live/7dd14e30-043a-11f2-867a-3f6d23f2a099.jpg"/>
+        </item>
+        <item>
+            <title><![CDATA[Man in his 30s stabbed to death in south London]]></title>
+            <description><![CDATA[Police say a murder investigation is under way after a man is stabbed in Battersea.]]></description>
+            <link>https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cv1jjp6lwnp7o#4</guid>
+            <pubDate>Wed, 30 Dec 2026 10:02:41 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31d7/live/c43f45a0-0437-11f2-867a-3f6d23f2a099.jpg"/>
         </item>
         <item>
             <title><![CDATA['Giant of Northern Soul' Russ Winstanley dies]]></title>
@@ -175,28 +191,12 @@
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/927c/live/5a0121d0-0438-11f2-867a-3f6d23f2a099.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Singapore charges man with assaulting elderly stall owner who patted his daughter's head]]></title>
-            <description><![CDATA[A video of the alleged assault in August went viral, sparking sympathy for the elderly noodle stall owner.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmwyyd0j8nndo#4</guid>
-            <pubDate>Wed, 30 Dec 2026 05:02:01 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1635/live/d289d9a0-03ff-11f2-83aa-1be806eb3ef7.jpg"/>
-        </item>
-        <item>
             <title><![CDATA[South Korea set to end year with no foreign adoptions, for first time in 70 years]]></title>
             <description><![CDATA[Since the 1950s, South Korea has sent some 170,000 children and babies abroad for adoption.]]></description>
             <link>https://www.bbc.co.uk/news/articles/cqkggzx1818ro?at_medium=RSS&amp;at_campaign=rss</link>
             <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cqkggzx1818ro#4</guid>
             <pubDate>Wed, 30 Dec 2026 08:25:19 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/9dfce2c0-041f-11f2-a84e-25f0ef83c790.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Four dead after storms in US northeast as West Coast braces for severe weather]]></title>
-            <description><![CDATA[After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.]]></description>
-            <link>https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o#4</guid>
-            <pubDate>Wed, 30 Dec 2026 02:28:36 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg"/>
         </item>
         <item>
             <title><![CDATA[AI allegations against award-winning Australian writer prompt magazine to remove stories]]></title>
@@ -255,12 +255,20 @@
             <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c812/live/22bfab60-042e-11f2-867a-3f6d23f2a099.jpg"/>
         </item>
         <item>
-            <title><![CDATA[Cross ends Greaves' dream run as Littler marches on]]></title>
-            <description><![CDATA[Rob Cross produces stunning display to end Beau Greaves' World Darts Championship run as Luke Littler makes the quarter-finals and Michael van Gerwen suffers a shock early exit.]]></description>
-            <link>https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/darts/articles/c9zrrnp8zl7yo#9</guid>
-            <pubDate>Tue, 29 Dec 2026 23:45:50 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ee1/live/120ab0e0-03d3-11f2-9789-d34d7df2383c.jpg"/>
+            <title><![CDATA[McIlroy eyes Masters history in 2027 before home Ryder Cup]]></title>
+            <description><![CDATA[BBC Sport NI looks at a big year for Irish men's golf in 2027 as Rory McIlroy eyes Masters history before Adare Manor stages the Ryder Cup. ]]></description>
+            <link>https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/golf/articles/c63ee1k998ezo#9</guid>
+            <pubDate>Wed, 30 Dec 2026 10:32:05 GMT</pubDate>
+            <media:thumbnail width="240" height="134" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bbc6/live/702e2a70-02d5-11f2-abcf-c1c05d62fe1b.png"/>
+        </item>
+        <item>
+            <title><![CDATA[How a South African teenager ended up playing with England's 1966 winners ]]></title>
+            <description><![CDATA[Several of England's 1966 World Cup-winning team starred as guest players in South Africa in the 1970s, inspiring teenager Colin Gie.]]></description>
+            <link>https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o?at_medium=RSS&amp;at_campaign=rss</link>
+            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/crz66p11d6j8o#9</guid>
+            <pubDate>Wed, 30 Dec 2026 11:16:57 GMT</pubDate>
+            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b5f/live/4a319540-02e0-11f2-93fb-ad5532332e86.jpg"/>
         </item>
         <item>
             <title><![CDATA[Returning Raducanu confident but expects 'hiccups' after seven months out]]></title>
@@ -269,14 +277,6 @@
             <guid isPermaLink="false">https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do#9</guid>
             <pubDate>Wed, 30 Dec 2026 09:34:42 GMT</pubDate>
             <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a68/live/a8b00310-0432-11f2-867a-3f6d23f2a099.jpg"/>
-        </item>
-        <item>
-            <title><![CDATA[Leeds fans dreaming of Europe after hammering Hull to reach top four]]></title>
-            <description><![CDATA[Leeds United are up to fourth in the Premier League, their best position at this stage of a season since 2002. ]]></description>
-            <link>https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo?at_medium=RSS&amp;at_campaign=rss</link>
-            <guid isPermaLink="false">https://www.bbc.co.uk/sport/football/articles/cqrkkn8jzlgpo#9</guid>
-            <pubDate>Tue, 29 Dec 2026 23:12:26 GMT</pubDate>
-            <media:thumbnail width="240" height="135" url="https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1555/live/6d9d6430-03d7-11f2-987f-918cf10ebde9.jpg"/>
         </item>
         <item>
             <title><![CDATA[Five-star Leeds thrash Hull to move into top four]]></title>
